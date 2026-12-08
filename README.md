@@ -10,7 +10,7 @@
 [![Newsletter](https://img.shields.io/badge/Newsletter-1.7k_subscribers-0F1B2D?style=for-the-badge&logo=substack&logoColor=white)](https://www.linkedin.com/newsletters/ia-que-diz-quando-n%C3%A3o-sabe-7534694076336508928/)
 
 [![Claude Partner Network](https://img.shields.io/badge/Anthropic-Claude_Partner_Network-D97757?style=for-the-badge&logo=anthropic&logoColor=white)](https://www.arkolabs.ia.br)
-[![Global Trust Challenge](https://img.shields.io/badge/Global_Trust_Challenge_2026-SHIELD--ID_team_lead-5B8DEF?style=for-the-badge)](https://globalchallenge.ai)
+[![Global Trust Challenge](https://img.shields.io/static/v1?label=Global%20Trust%20Challenge%202026&message=SHIELD-ID%20team%20lead&color=5B8DEF&style=for-the-badge)](https://globalchallenge.ai)
 
 <sub>Claude Partner Network (Anthropic) · IEEE Senior Member · AI/ML Post-Graduate @ UT Austin · Ribeirão Preto, Brazil · 🇧🇷 🇺🇸 🇪🇸</sub>
 
