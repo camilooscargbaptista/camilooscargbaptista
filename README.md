@@ -9,6 +9,7 @@
 [![Blog](https://img.shields.io/badge/Blog-articles-FF5722?style=for-the-badge&logo=rss&logoColor=white)](https://www.arkolabs.ia.br/blog/)
 [![Newsletter](https://img.shields.io/badge/Newsletter-1.7k_subscribers-0F1B2D?style=for-the-badge&logo=substack&logoColor=white)](https://www.linkedin.com/newsletters/ia-que-diz-quando-n%C3%A3o-sabe-7534694076336508928/)
 
+[![In the press](https://img.shields.io/badge/In_the_press-g1_·_Folha_·_CNBC-C0392B?style=for-the-badge&logo=googlenews&logoColor=white)](#-in-the-press)
 [![Claude Partner Network](https://img.shields.io/badge/Anthropic-Claude_Partner_Network-D97757?style=for-the-badge&logo=anthropic&logoColor=white)](https://www.arkolabs.ia.br)
 [![Global Trust Challenge](https://img.shields.io/static/v1?label=Global%20Trust%20Challenge%202026&message=SHIELD-ID%20team%20lead&color=5B8DEF&style=for-the-badge)](https://globalchallenge.ai)
 
@@ -155,6 +156,23 @@ Extracts the Brazilian income tax return (IRPF) from PDF, digital or scanned, ch
 </td>
 </tr>
 </table>
+
+## 📰 In the press
+
+<sub>Quoted as an IEEE expert on fraud, deepfakes and agentic AI. Also a spokesperson at the IEEE Global Survey press conference in Brazil.</sub>
+
+| | Outlet | Topic | Date |
+|:-:|---|---|---|
+| 📺 | [**Times Brasil · CNBC** (TV)](https://www.youtube.com/watch?v=Yn8bbStJCm8) | IEEE Global Survey: the impact of technology in 2026 | 2026 |
+| 📰 | [**Folha de S.Paulo**](https://www1.folha.uol.com.br/tec/2026/07/idosos-enfrentam-taxa-de-erro-cinco-vezes-maior-em-biometria-facial-e-sofrem-com-golpes-e-restricoes.shtml) | Facial biometrics fails 5x more with older adults | Jul 2026 |
+| 📰 | [**Correio Braziliense**](https://www.correiobraziliense.com.br/economia/2026/04/7406124-perdas-com-deepfake-custam-uss-2-bilhoes.html) | Deepfake losses reach US$ 2 billion | Apr 2026 |
+| 📰 | [**g1**](https://g1.globo.com/tecnologia/noticia/2025/12/06/perdi-r-4000-ao-comprar-uma-agua-de-r-3-diz-vitima-do-golpe-do-cartao-trocado-veja-como-se-proteger.ghtml) | The swapped-card scam: how to protect yourself | Dec 2025 |
+| 📰 | [**Metrópoles**](https://www.metropoles.com/mundo/ia-agentica-mercado-2026-estudo) | Agentic AI will reshape jobs in 2026 | Nov 2025 |
+| 🎙️ | [**Rádio Eldorado** · Start Eldorado](https://docs.la.nec.com/podcast) | From generative to agentic AI | 2025 |
+| 📰 | [**Correio do Povo**](https://www.correiodopovo.com.br/jornal-com-tecnologia/ia-e-visao-computacional-tem-combatido-fraudes-e-deepfakes-aponta-especialista-1.1696887) · [**TI Inside**](https://tiinside.com.br/12/03/2026/visao-computacional-ganha-forca-no-combate-a-fraudes-digitais-e-deepfakes-superando-a-percepcao-humana-afirma-especialista-do-ieee/) · [**Inforchannel**](https://inforchannel.com.br/2026/03/09/visao-computacional-ganha-forca-no-combate-a-fraudes-digitais-e-deepfakes/) · **A Crítica** | Computer vision against fraud and deepfakes | Mar 2026 |
+| 📰 | [**Jornal do Comércio**](https://www.jornaldocomercio.com/colunas/mercado-digital/2025/11/1225924-agentes-de-ia-devem-ser-adotados-em-massa-a-partir-de-2026-diz-ieee.html) · [**A Crítica**](https://www.acritica.com/economia/ia-deixa-ambiente-virtual-e-ganha-espaco/) · [**Guia do PC**](https://www.guiadopc.com.br/pesquisas-estudos/55341/pesquisa-global-do-ieee-aponta-massificacao-da-ia-agentica-em-2026-e-alerta-para-desafios-de-educacao-infraestrutura-e-etica-no-brasil.html) | Agentic AI goes mainstream in 2026 (IEEE survey) | Nov 2025 |
+| ✍️ | [**A Tribuna**](https://www.atribuna.com.br/opiniao/tribuna-livre/tribuna-livre-var-algoritmos-e-o-futuro-do-esporte-1.508611) · [**Hora Campinas**](https://horacampinas.com.br/artigo-var-algoritmos-e-o-futuro-do-esporte-quando-a-tecnologia-entra-em-campo-por-camilo-girardelli/) · [**Trends CE**](https://www.trendsce.com.br/2026/03/20/var-algoritmos-e-o-futuro-do-esporte-quando-a-tecnologia-entra-em-campo/) · [**Guia do PC**](https://guiadopc.com.br/artigos/56588/var-algoritmos-e-o-futuro-do-esporte-quando-a-tecnologia-entra-em-campo.html) | Op-ed (by me): VAR, algorithms and the future of sport | Mar–Apr 2026 |
+| 🏛️ | [**IEEE Transmitter**](https://transmitter.ieee.org/author/camilogirardellibaptista/) | Author profile, IEEE Computational Intelligence Society | — |
 
 ## ✍️ Writing & talks
 
