@@ -54,6 +54,37 @@ Selected for the prototyping phase of the **Global Trust Challenge 2026** (IEEE 
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⚔️ Guilda
+**An AI dev team that takes any repo all the way to a ready PR.**
+
+A loop of Claude Code agents: an oracle that plans and verifies, devs and QA working headless, gates with proof tied to the commit, a read-only reviewer agent. The owner only decides and merges. One-line install on Mac and Windows.
+
+![Arko Labs](https://img.shields.io/badge/product-Arko_Labs-E8A33D?style=flat-square)
+![Claude Code](https://img.shields.io/badge/-Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+**→ [See how it works](https://www.arkolabs.ia.br/en/guilda/)**
+
+</td>
+<td width="50%" valign="top">
+
+### 🏦 Credit Analyser
+**Credit analysis on tax documents, built for banks.**
+
+Extracts the Brazilian income tax return (IRPF) from PDF, digital or scanned, checks every section against the printed totals and runs a versioned credit policy with an explainable score. Personal data encrypted with AWS KMS, hash-chained audit trail, LGPD data-subject rights built in.
+
+![Fintech](https://img.shields.io/badge/domain-banking-5B8DEF?style=flat-square)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Terraform](https://img.shields.io/badge/-Terraform_AWS-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+
+**→ Private · demo on request at [arkolabs.ia.br](https://www.arkolabs.ia.br)**
+
+</td>
+</tr>
 </table>
 
 <br>
