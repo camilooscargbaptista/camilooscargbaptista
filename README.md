@@ -116,6 +116,7 @@ Extracts the Brazilian income tax return (IRPF) from PDF, digital or scanned, ch
 <h4><a href="https://github.com/camilooscargbaptista/architect">Architect</a></h4>
 <p>Architecture analysis for Claude Code. C4 diagrams, anti-patterns, score 0–100.</p>
 <img src="https://img.shields.io/github/stars/camilooscargbaptista/architect?style=flat-square&color=gold" />
+<br><a href="https://marketplace.visualstudio.com/items?itemName=camilooscargbaptista.architect-intelligence"><img src="https://img.shields.io/badge/VS_Code-Marketplace-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" /></a> <a href="https://github.com/marketplace/actions/architect-intelligence"><img src="https://img.shields.io/badge/GitHub-Marketplace-24292e?style=flat-square&logo=github&logoColor=white" /></a>
 <br><sub><b>→ Perception</b></sub>
 </td>
 <td width="33%" align="center" valign="top">
