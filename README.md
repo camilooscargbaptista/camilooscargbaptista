@@ -165,7 +165,7 @@ Extracts the Brazilian income tax return (IRPF) from PDF, digital or scanned, ch
 |:-:|---|---|---|
 | 📺 | **SBT News** · News Manhã (live) | Data centers and water consumption | Mar 2026 |
 | 📺 | [**Times Brasil · CNBC**](https://www.youtube.com/watch?v=Yn8bbStJCm8) | IEEE Global Survey: technology in 2026 | Nov 2025 |
-| 📺 | **TV Fronteira** | Fraud and deepfakes | Mar 2026 |
+| 📺 | [**TV Fronteira** · A Nossa Manhã](https://www.youtube.com/watch?v=GUUkcoNL-Uw) | AI and computer vision against digital fraud | Mar 2026 |
 | 📰 | [**Folha de S.Paulo**](https://www1.folha.uol.com.br/tec/2026/07/idosos-enfrentam-taxa-de-erro-cinco-vezes-maior-em-biometria-facial-e-sofrem-com-golpes-e-restricoes.shtml) | Facial biometrics fails 5x more with older adults | Jul 2026 |
 | 📰 | [**Correio Braziliense**](https://www.correiobraziliense.com.br/economia/2026/04/7406124-perdas-com-deepfake-custam-uss-2-bilhoes.html) | Deepfake losses reach US$ 2 billion | Apr 2026 |
 | 📰 | [**Valor Econômico**](https://valor.globo.com/publicacoes/especiais/tendencias-do-futuro/noticia/2025/12/18/autonomia-de-agentes-de-ia-comeca-em-2026.ghtml) (online + print) | Agent autonomy starts in 2026 | Dec 2025 |
